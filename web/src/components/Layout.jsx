@@ -152,7 +152,17 @@ export default function Layout() {
       <footer className="mt-16 border-t border-line">
         <div className="mx-auto grid max-w-6xl justify-items-center gap-3 px-4 py-8 text-center sm:px-6">
           <p className="max-w-xl text-sm text-ink-3">{t('footer.note')}</p>
-          <p className="font-mono text-xs text-ink-3">© {new Date().getFullYear()} Miraç Deprem</p>
+          <p className="font-mono text-xs text-ink-3">
+            © {new Date().getFullYear()}{' '}
+            <a
+              href="https://www.miracdeprem.com"
+              target="_blank"
+              rel="noopener"
+              className="underline underline-offset-2 hover:decoration-2"
+            >
+              Miraç Deprem
+            </a>
+          </p>
         </div>
       </footer>
     </div>
